@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá! Eu sou a Lívia Martins 👋
 
-<!--
-**lliviamartins/lliviamartins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia de Software na UniAnchieta.
 
-Here are some ideas to get you started:
+💻 Tenho interesse em desenvolvimento de software e Inteligência Artificial, especialmente LLMs e agentes de IA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Atualmente estudando
+- Python
+- Java e Programação Orientada a Objetos
+- Inteligência Artificial e LLMs
+- APIs REST
+- SQL e Banco de Dados
+
+### Tecnologias e ferramentas
+- Python
+- Java
+- SQL
+- Git e GitHub
+
+### Objetivo
+Desenvolver minhas habilidades em Engenharia de Software e Inteligência Artificial por meio de estudos e projetos práticos.
